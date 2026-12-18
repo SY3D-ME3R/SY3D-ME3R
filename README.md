@@ -20,9 +20,14 @@
   <img src="./assets/about-terminal.svg" width="100%" alt="About Syed Meer" />
 </p>
 
+<p align="center"><b>SHAH MEER (SYED MEER)</b> — Engineer at NUCTECH, SAPT Kemari Port, Karachi, Pakistan · WhatsApp Bot Developer, creator of VENOM</p>
+
+<p align="center">🌐 <a href="https://syed-meer-about.vercel.app/"><b>Official Website: syed-meer-about.vercel.app</b></a> · 🤖 <a href="https://SyedMeer.xo.je">VENOM Pairing Website</a></p>
+
 <h3 align="center">🚀 About Me</h3>
 
 <p align="center">
+🏗️ Engineer at <b>NUCTECH</b>, SAPT Kemari Port, Karachi<br/>
 🔭 Currently working on <b>DESTROYER-MD</b> — my WhatsApp bot<br/>
 🌱 Learning <b>ethical hacking &amp; cybersecurity</b><br/>
 💬 Ask me about <b>WhatsApp bots, pairing &amp; automation</b><br/>
